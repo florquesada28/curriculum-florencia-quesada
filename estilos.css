@@ -55,7 +55,7 @@ header {
 .menu-derecha li a {
     color: #FFFFFF;
     text-decoration: none;
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-size: 12px;
     font-weight: 400;
     letter-spacing: 2px;
@@ -67,7 +67,7 @@ header {
     color: #59CA90;
 }
 
-.logo-link {
+.logo-link { /*ninguna de estas propiedades se justifica para aplicar, el más extraño es el position, lo que pasa es que cuando se quitan las propiedades el tamaño del header es más grande, y la solución es simplemente achicar el padding en lugar de escribir 5 líneas de texto, en equipos de trabajo la lectura tiene que ser lo más sencilla porque sino todos se marean*/
     display: flex;
     align-items: center;
     position: absolute;
@@ -113,7 +113,7 @@ header {
     display: block;
 }
 
-.hero-textos {
+.hero-textos { /*todo esto no necesita position*/
     position: absolute;
     top: 50%;
     left: 40px;
@@ -127,7 +127,7 @@ header {
 
 .hero-textos h1 {
     color: #FF0000;
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 600;
     font-size: 120px;
     line-height: 0.85;
@@ -140,7 +140,7 @@ header {
 
 .hero-textos h2 {
     color: #FFFFFF;
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda desde body*/
     font-weight: 100;
     font-style: italic;
     font-size: 38px;
@@ -159,7 +159,7 @@ header {
     color: #FF0000;
 }
 
-.introduccion {
+.introduccion { /*si sacamos todas estas propiedades no hay ni un solo cambio en el archivo*/
     width: 100%;
     margin-top: 95px;
     display: flex;
@@ -171,7 +171,7 @@ header {
     background-color: #59CA90;
     padding: 60px 40px;
     color: #19150A;
-    position: relative;
+    position: relative; /*por qué?*/
     width: 100%;
     display: flex;
     justify-content: center;
@@ -183,8 +183,8 @@ header {
 }
 
 .div-intro-saludo h2 {
-    font-family: 'Archivo', sans-serif;
-    font-weight: 600;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
+    font-weight: 600; /*es necesario?*/
     font-size: 32px;
     color: #19150A;
     margin-bottom: 20px;
@@ -213,7 +213,7 @@ header {
 }
 
 .div-intro-saludo p {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 400;
     font-size: 16px;
     line-height: 1.6;
@@ -227,7 +227,7 @@ header {
     padding: 80px 40px;
     display: flex;
     justify-content: center;
-    align-items: flex-start;
+    align-items: flex-start; /*es necesario?*/
     gap: 95px;
 }
 
@@ -236,7 +236,7 @@ header {
 }
 
 .div-intro-texto-izq h3 {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 400;
     font-style: italic;
     font-size: 26px;
@@ -262,7 +262,7 @@ header {
 }
 
 .div-intro-texto-izq p {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 400;
     font-size: 16px;
     line-height: 1.5;
@@ -274,16 +274,16 @@ header {
 }
 
 .div-intro-contenido {
-    background-color: #19150A;
+    background-color: #19150A; /*es necesario?*/
     border: 1px solid #59CA90;
     border-radius: 12px;
     padding: 40px;
-    position: relative;
-    width: 600px;
+    position: relative; /*es necesario?*/ 
+    width: 600px; /*ojo con las medidas fijas*/
 }
 
 .div-intro-contenido p {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 400;
     font-size: 14px;
     line-height: 1.7;
@@ -297,7 +297,7 @@ header {
 }
 
 .svg-flor-decorativa {
-    position: absolute;
+    position: absolute; /*se puede hacer con flex*/
     bottom: 20px;
     right: 20px;
     background-color: #59CA90;
@@ -306,16 +306,16 @@ header {
 
 .seccion-proyectos {
     padding: 40px;
-    text-align: center;
-    position: relative;
+    text-align: center; /*por qué una section tiene una propiedad de texto?*/ 
+    position: relative; /*es necesario?*/ 
 }
 
 .seccion-proyectos h2 {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 400;
     font-style: italic;
     font-size: 22px;
-    color: #FFFFFF;
+    color: #FFFFFF;  /*ya se hereda de body*/
     letter-spacing: 2px;
     margin-bottom: 40px;
 }
@@ -367,8 +367,8 @@ header {
 footer {
     background-color: #19150A;
     padding: 60px 95px 30px 95px;
-    position: relative;
-    overflow: hidden;
+    position: relative; /*es necesario?*/
+    overflow: hidden; /*no deberías tener que usar esta propiedad si el resto de las propiedades están bien aplicadas*/
     width: 100%;
 }
 
@@ -405,7 +405,7 @@ footer {
 }
 
 .p-titulo-col {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 600;
     font-size: 12px;
     color: #FF0000;
@@ -422,7 +422,7 @@ footer {
 }
 
 .footer-contenido ul li a {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 400;
     font-size: 12px;
     color: #FFFFFF;
@@ -436,8 +436,8 @@ footer {
 }
 
 .h2-gracias h2 {
-    font-family: 'Archivo', sans-serif;
-    font-weight: 600;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
+    font-weight: 600; 
     font-size: 75px;
     color: #FFFFFF;
     text-align: right;
@@ -472,7 +472,7 @@ footer {
 }
 
 .div-copyright p {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 400;
     font-size: 12px;
     color: #FFFFFF;
@@ -505,7 +505,7 @@ footer {
         position: static;
         transform: none;
         flex-direction: column;
-        align-items: flex-start;
+        align-items: flex-start; /*es necesario?*/
         gap: 20px;
         left: 0;
         right: 0;
@@ -547,7 +547,7 @@ footer {
 
     .footer-contenido {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: flex-start; /*es necesario?*/
         gap: 40px;
     }
 
@@ -563,17 +563,17 @@ footer {
 
     .div-copyright {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: flex-start; /*es necesario?*/
         gap: 10px;
     }
-}
+} /*el @media con esta forma de aplicarlo siempre tiene que ir al final de todo el archivo, tiene que ver con la lógica de cascada*/
 
-body {
+body { 
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: sans-serif;
-}
+} /*salvo en el caso del responsive no es correcto tener selectores repetidos, ya definiste a body en la línea 24, además ya están aplicados en el selector universal así que estás pisando muchas veces lo mismo y se hace un código muy largo*/
 
 main.lista-proyectos {
     width: 100%;
@@ -748,7 +748,7 @@ article[class^="proyecto-"] a {
 }
 
 .btn-volver {
-    align-self: flex-start;
+    align-self: flex-start; /*es necesario?*/
     display: inline-block;
     margin-bottom: 1.5rem;
     color: #ffffff;
@@ -809,7 +809,7 @@ body.body-contacto {
 }
 
 .seccion-contacto-total .h1-titulo-intro {
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     font-weight: 100;
     font-style: italic;
     font-size: 1.8rem;
@@ -837,7 +837,7 @@ body.body-contacto {
     letter-spacing: 1px;
     display: flex;
     flex-direction: column;
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     text-transform: uppercase;
 }
 
@@ -885,7 +885,7 @@ body.body-contacto {
     padding: 0.7rem 0.9rem;
     color: #ffffff;
     font-size: 0.85rem;
-    font-family: 'Archivo', sans-serif;
+    font-family: 'Archivo', sans-serif; /*ya se hereda de body*/
     width: 100%;
 }
 

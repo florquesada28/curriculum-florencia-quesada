@@ -6,19 +6,20 @@
     <title>Margen - Portfolio 2026</title>
     <link rel="stylesheet" href="estilos.css">
     <link rel="icon" type="image/png" href="img/vector.svg">
+    <!--falta etiqueta para que funcione el responsive-->
 </head>
 
 <body>
-    <header>
+    <header> <!--a menos que tenga alguna justificación desde css no es correcto que haya una etiqueta que contenga una sola etiqueta, acá sobra el nav que podría contener todos los elementos directamente, ahora si el nav se utilizara como contenedor con un max-width sí se justifica porque su aplicación se valida desde las propiedades css-->
         <nav class="navegacion-principal">
-            <ul class="menu-izquierda">
-                <li><a href="sobre-mi.html">SOBRE MÍ</a></li>
+            <ul class="menu-izquierda"> <!--para mejora, esto parece medio chino porque tenés una estructura ul->li->a y es un camino largo, esto viene de la mano con lo anterior de no usar etiquetas de más, y sí, la lógica de las ul son así y es correcto, pero también está bueno pensar estratégicamente, entonces, si esto es un conjunto de botones sirve para navegar dentro de mi sitio capaz que me conviene que sea un nav, y si ya se contiene en otro nav capaz está bueno cambiar el nav padre por un div y está, porque no quedan otras opciones para agrupar semánticamente en el header-->
+                <li><a href="sobre-mi.html">SOBRE MÍ</a></li> <!--este link va a una página de error-->
                 <li><a href="proyectos.html">PROYECTOS</a></li>
             </ul>
             <a href="index.html" class="logo-link">
                 <img src="img/favicon.vsg.svg" alt="Logo Margen">
             </a>
-            <ul class="menu-derecha">
+            <ul class="menu-derecha"> <!--esta es más controversial, podrías aplicar la etiqueta A directamente en lugar de hacer todo el caminito para una sola A-->
                 <li><a href="contacto.html">CONTACTO</a></li>
             </ul>
         </nav>
@@ -26,25 +27,25 @@
 
     <main>
         <section class="hero">
-            <div class="background">
+            <div class="background"> <!--por qué la imagen de fondo está desde el html y no css? aprendimos otras herramientas-->
                 <img src="img/fondo-hero.png" alt="Fondo hero" width=100%;>
             </div>
             <div class="hero-textos">
                 <h1>MAR<span class="salto-linea">GEN</span></h1>
-                <h2>PORT<span class="salto-linea">FOLIO</span><span class="salto-linea">2026</span></h2>
+                <h2>PORT<span class="salto-linea">FOLIO</span><span class="salto-linea">2026</span></h2> <!--si la caja contenedora tiene un max-width no hace fala que el año tenga un span porque se va va modificar desde las propiedades -->
             </div>
         </section>
 
-        <section class="introduccion">
-            <div class="div-intro-saludo">
+        <section class="introduccion"> <!--entiendo que semánticamente es correcto que los dos divs sean partes de la presentación, pero probá haciendo que los divs sean secciones directamente, vas a habilitar tener más etitquetas semánticas y menos choclazo-->
+            <div class="div-intro-saludo"> <!--hay una etiqueta semánticamente mejor, además no es correcto ponerle una class con el mismo nombre de la etiqueta, a lo sumo podés reemplazar la palabra "contenedor" o "container" si su función es contener-->
                 <div class="div-intro-saludo-interno">
-                    <h2><span class="hola-thin">¡Hola!</span> <span class="texto-rojo">soy Flor</span></h2>
+                    <h2><span class="hola-thin">¡Hola!</span> <span class="texto-rojo">soy Flor</span></h2> <!--el span se usa solo para diferenciar algo en particular de una línea de texto y no de -->
                     <p>Este es mi portfolio, un espacio donde reúno una selección de proyectos que realicé a lo largo de
                         mi recorrido en el diseño. Cada uno refleja distintas ideas, intereses y formas de abordar un
                         proyecto.</p>
                 </div>
             </div>
-            <div class="div-intro-contenido-wrapper">
+            <div class="div-intro-contenido-wrapper"> <!--por qué se llama wrapper?-->
                 <hgroup class="div-intro-texto-izq">
                     <h3>¿Qué es <span>Margen</span>?</h3>
                     <p>Lo que queda al costado <span class="salto-linea">también construye sentido.</span></p>
@@ -65,9 +66,9 @@
             </div>
         </section>
 
-        <section class="seccion-proyectos">
-            <h2>PROYECTOS</h2>
-            <div class="div-carrusel-proyectos">
+        <section class="seccion-proyectos"> 
+            <h2>PROYECTOS</h2> <!--no está funcionando la flechita, si no querés hacer que funcione podés resolver otra distribución que permita ir a la galería como "ver más" y que esto sea sólo los destacados-->
+            <div class="div-carrusel-proyectos"> <!--hay una etiqueta mejor para contener imágenes-->
                 <article class="div-tarjeta-proyecto">
                     <img src="img/mockup-ruido.jpg" alt="Proyecto Ruido" width=300>
                 </article>
@@ -79,7 +80,7 @@
     </main>
 
     <footer>
-        <div class="footer-bg">
+        <div class="footer-bg"> <!--misma pregunta que el bg del hero-->
             <img src="img/fondo-hero.png" alt="Fondo texturizado">
         </div>
         <div class="footer-contenido">
@@ -102,11 +103,11 @@
                     </ul>
                 </div>
             </div>
-            <div class="h2-gracias">
+            <div class="h2-gracias"> <!--es necesario el div?-->
                 <h2>GRACIAS <span class="salto-linea">POR VER</span></h2>
             </div>
         </div>
-        <div class="div-copyright">
+        <div class="div-copyright"> 
             <img src="img/favicon.vsg.svg" alt="Logotipo flor">
             <p>Todos los derechos reservados ® 2026</p>
         </div>
